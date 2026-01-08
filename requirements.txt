@@ -1,0 +1,9 @@
+fastapi 
+uvicorn 
+twilio 
+openai
+python-dotenv
+pypdf
+requests
+docx2txt
+fpdf2

@@ -1,0 +1,26 @@
+Nigeria Tax Act (NTA) 2025 & NTAA 2025 - Summary for ERP
+
+Overview: 
+A major overhaul enacted in June 2025, largely effective from January 1, 2026. Consolidates federal tax laws (CITA, PITA, VAT, etc.) into a unified statute. Replacement of FIRS with the Nigeria Revenue Service (NRS).
+
+Key Corporate Tax Changes:
+1. Small Company Exemption: Companies with annual turnover ≤ NGN 100 million are exempt from Companies Income Tax (CIT), CGT, and Development Levy.
+2. 0% CIT Rate: For companies with turnover ≤ NGN 50 million.
+3. Development Levy: A 4% levy on assessable profits for all companies (except small/non-resident ones), replacing Education Tax/IT Levy.
+4. Minimum Effective Tax (MET): 15% for companies with turnover ≥ NGN 50 billion or large multinational groups.
+5. Capital Gains Tax (CGT): Increased to 30% for companies. Digital/virtual assets are now taxable.
+
+Key Personal Tax Changes:
+1. Exemption: Income ≤ NGN 800,000 per annum is tax-exempt.
+2. Rent Deduction: 20% deduction (capped at NGN 500,000) allowed for employees.
+3. Higher Earners: Tax rates progressive up to 25%.
+
+VAT Changes:
+1. Rate: Remains at 7.5%.
+2. Input VAT Recovery: Expanded to include services and fixed assets directly related to taxable supplies.
+3. Fiscalization: Mandatory code-based e-invoicing and real-time integration with NRS.
+
+Administration (NTAA 2025):
+1. Registration: Mandatory for all taxable persons/entities.
+2. E-filing: Mandatory e-filing and e-payment systems.
+3. Dispute Resolution: 30-day timeline for objections; 20% payment of disputed tax required before High Court appeal.

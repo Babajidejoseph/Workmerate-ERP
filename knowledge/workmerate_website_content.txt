@@ -1,0 +1,33 @@
+Workmerate Website Content - Homepage & Agentic AI
+
+1.0. Homepage
+Sales (+234) 8036014972 | Support | Sign in
+Section 1
+Headline: Smart Tax and Compliance System, trusted and built to scale
+Subheadline: Let WorkMerate ERP do the tax work. WorkMerate automates your compliance tasks for speed, accuracy, and scale.
+Section 2
+See what makes WorkMerate ERP Suite unique
+WorkMerate ERP automates all tax computations, filing, VAT, e-invoicing, and integrates with FIRS platform real-time.
+* Scalable ERP built for Nigeria’s evolving tax landscape
+* Automated compliance, audit-ready from day one.
+* Smart e-invoicing, seamlessly connected to tax authorities.
+* All your operations, one powerful platform
+
+2.0 Agentic AI
+Headline: Agentic AI for WorkmerateERP: Actionable compliance, intelligent automation, seamless ERP native.
+Subhead: Elevate your ERP with autonomous AI agents that act, reason, and execute in your native workflows—with auditability, accuracy, and scale.
+
+What is Agentic AI in ERP:
+Agentic AI in ERP is a platform that embeds autonomous AI agents directly into your ERP environment. These agents understand your business rules, reference authoritative tax and compliance data, and carry out tasks such as data enrichment, rule-based decisions, document generation, and system updates without manual prompts for every step.
+
+Core Capabilities:
+1. Action and Execution: Agents perform concrete tasks inside ERP: generate documents, file returns, compute duties, update master data, trigger approvals.
+2. Reasoning and Context: Agents reason with your data and 1,400+ integrations, maintaining context across processes.
+3. Compliance at Scale: Global tax content, rules, and multi-cloud reliability support the entire compliance lifecycle.
+4. Safe Collaboration: Model Context Protocol and guardrails ensure agents cooperate with human workflows.
+5. Observability: Every action, decision, and data change is logged with clear lineage for audits.
+
+Use Cases:
+- Taxability and rate validation inside ERP
+- Compliance lifecycle automation (certifications, renewals)
+- Data enrichment and document generation

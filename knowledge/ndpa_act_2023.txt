@@ -1,0 +1,19 @@
+Nigeria Data Protection Act (NDPA) 2023 - Summary for ERP
+
+Overview:
+Nigeria's first comprehensive data protection law, signed June 12, 2023. Replaces NDPR 2019. Governed by the Nigeria Data Protection Commission (NDPC).
+
+Key Provisions:
+1. Scope: Applies to all data controllers/processors operating in Nigeria or processing data of Nigerian residents.
+2. Lawful Basis: Processing requires a lawful basis: Consent, Contract, Legal Obligation, Vital Interest, Public Interest, or Legitimate Interest (new).
+3. Data Subject Rights: Right to erasure, restriction, withdrawal of consent, and objection to automated decision-making.
+4. Consent: Must be freely given, specific, informed, and unambiguous. Special protection for children (parental consent).
+5. Data Breach: Serious breaches must be reported to NDPC within 72 hours.
+6. Cross-Border Transfer: Only allowed to countries with adequate data protection or via specific safeguards/consent.
+7. Data Protection Officers (DPOs): Mandatory for controllers of "major importance".
+8. DPIA: Required for high-risk processing activities.
+
+Compliance for SMEs:
+- Register with NDPC if categorized as "Major Importance".
+- Implement technical measures (encryption, access controls).
+- Maintain an auditable log of data processing activities.
