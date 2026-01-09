@@ -191,7 +191,7 @@ def record_sale(
         # Update inventory
         new_quantity = available_qty - quantity
         cursor.execute(
-            "UPDATE inventory SET quantity = ?, updated_at = CURRENT_TIMESTAMP WHERE id = ?",
+            "UPDATE inventory SET quantity = ? WHERE id = ?",
             (new_quantity, product_id)
         )
         

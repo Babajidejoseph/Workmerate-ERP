@@ -305,9 +305,9 @@ async def whatsapp_webhook(
         if filename:
             user_message += f"\n[Document Uploaded: {filename}]"
     
-    # Trigger typing indicator (disabled - Beta API issues)
-    # if MessageSid:
-    #     background_tasks.add_task(send_typing_indicator, user_phone, MessageSid)
+    # Trigger typing indicator
+    if MessageSid:
+        background_tasks.add_task(send_typing_indicator, user_phone, MessageSid)
     
     # Generate AI response
     try:

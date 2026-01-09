@@ -74,7 +74,9 @@ class ConversationAgent:
         """Initialize the conversation agent with API client and configuration."""
         self.client = OpenAI(
             base_url=settings.openai.base_url,
-            api_key=settings.openai.api_key
+            api_key=settings.openai.api_key,
+            timeout=60.0,  # 60 second timeout
+            max_retries=2  # Retry twice on failure
         )
         self.model = settings.openai.model
         self.max_tokens = settings.openai.max_tokens
